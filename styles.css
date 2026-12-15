@@ -213,3 +213,12 @@ footer .links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.75rem}
 .glance-result span{display:block;margin-top:.6rem;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:900px){.svc-grid{grid-template-columns:1fr}.glance{position:static}.head--photo .head-photo{width:min(80%,22rem)}}
 .head-cta{margin-top:1.75rem}
+
+/* Client gallery */
+.gform{display:grid;gap:.6rem;max-width:22rem;margin-top:1.5rem}
+.gform input{font:inherit;padding:.8rem 1rem;border:1px solid #000;border-radius:0;letter-spacing:.08em}
+.gmsg{min-height:1.4em;color:#7a4db8;margin:0}
+.gal-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.gal-cols{grid-template-columns:1fr}}
+.gal-cols img{aspect-ratio:auto;object-fit:contain}
+.gform[hidden]{display:none}
