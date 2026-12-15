@@ -222,3 +222,23 @@ footer .links{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.75rem}
 @media (max-width:900px){.gal-cols{grid-template-columns:1fr}}
 .gal-cols img{aspect-ratio:auto;object-fit:contain}
 .gform[hidden]{display:none}
+
+/* About us: team */
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(2rem,5vw,4rem);margin-top:2.5rem;align-items:start}
+.member .portrait{border-radius:16px}
+.member-text h2{margin:1.25rem 0 .2rem}
+.member-role{color:#7a4db8;font-weight:600;margin:0 0 .8rem}
+.member .actions{margin-top:1.2rem}
+@media (max-width:760px){.team{grid-template-columns:1fr}}
+
+/* Wellness treatments */
+.wellness h2{margin-top:2.5rem}
+.w-list{display:grid;gap:1rem}
+.w-item{border:1px solid #e4d8f3;border-radius:14px;padding:1.2rem 1.4rem;background:#fff}
+.w-item h3{margin:0 0 .4rem;font-size:1.2rem}
+.w-item p{margin:0 0 .7rem}
+.w-prices{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem .6rem}
+.w-prices li{background:#f6f1fc;color:#4a2689;border-radius:999px;padding:.25rem .75rem;font-size:.92rem;font-weight:600}
+.w-notes{margin-top:1.2rem;color:#4a2689}
+.w-by{font-size:.85rem;color:#7a4db8;font-family:inherit;margin-left:.3rem}
+.w-book{margin:.2rem 0 .7rem;font-weight:600}
